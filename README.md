@@ -1,50 +1,40 @@
-# Oria • Studio Pilates & Coffee Shop
+# Oria • Studio Pilates
 
-Site web vitrine épuré et fidèle à l'esthétique du studio de référence (*Ohana Pilates*), conçu pour **Oria Studio Pilates & Coffee Shop** dans la **Vaunage (Nîmes)**.
-
----
-
-## ✨ Contenu & Fonctionnalités (100% basé sur vos informations réelles)
-
-1. **Hero Section** :
-   - Fond architectural épuré avec arches et lumière chaude.
-   - Tagline : `STUDIO DE PILATES & COFFEE SHOP • VAUNAGE - NÎMES`
-   - **Grand logo officiel Oria Studio Pilates** au centre en lettres crème avec ombre douce.
-   - Slogan officiel : **« Le premier studio de Pilates Reformer de la Vaunage »**
-   - Sous-titre : *Découvrez un lieu chaleureux dédié au mouvement conscient, au bien-être et au partage autour d'un Coffee Shop de spécialité.*
-   - Bouton pilule unique : *« Être informé de l'ouverture »* avec les avatars (dont le portrait de Victoria).
-
-2. **Menu Mobile Plein Écran (Style Ohana Screenshot 2)** :
-   - Fond crème lin avec liens directs :
-     - *Le Studio*
-     - *Reformer*
-     - *L'Équipe*
-     - *Coffee Shop*
-     - *Offre de Lancement*
-     - *Instagram*
-   - Bouton pilule sombre et ruban animé en bas.
-
-3. **Ruban Défilant Animé** :
-   - `PILATES REFORMER ✦ COFFEE SHOP ✦ 1ER STUDIO DE LA VAUNAGE ✦ VAUNAGE - NÎMES ✦ OUVERTURE PROCHAINEMENT`
-
-4. **Présentation Épurée du Concept** :
-   - Encadré visuel élégant : **« Photos du studio à venir — En cours d'aménagement dans la Vaunage ✨ »**.
-   - Le Reformer : renforcement profond, posture, zéro choc articulaire.
-   - L'Équipe : présentation de **Victoria Guichard** avec sa photo officielle + 2 emplacements élégants pour les futurs coachs.
-   - Le Coffee Shop : lieu d'échange, cafés de spécialité et boissons chaudes.
-
-5. **Offre de Lancement** :
-   - Mise en avant du pack découverte **3 séances à 20 €** la séance (60 €).
-
-6. **Instagram Officiel** :
-   - Encadré épuré et bouton direct vers [`@oria.studio_pilates`](https://www.instagram.com/oria.studio_pilates/) pour suivre les coulisses et l'annonce de l'ouverture officielle.
-
-7. **Modal Simple de Pré-inscription** :
-   - Formulaire épuré pour récolter les contacts (Nom, Email, Téléphone facultatif) et prévenir les membres en priorité lors du lancement.
+Site vitrine d'**Oria Studio Pilates**, le premier studio de Pilates Reformer à Langlade, dans la Vaunage.
+📍 524 chemin des Rouzaous, 30980 Langlade — 06 31 33 51 14 · 07 88 07 21 90 — pilates.oria@gmail.com
 
 ---
 
-## 🌐 Visualisation
+## Contenu du site (une seule page)
 
-- Double-cliquez sur [`index.html`](file:///c:/Users/alexi/Desktop/Oria%20pilates/index.html) pour l'ouvrir dans votre navigateur.
-- Ou rendez-vous sur le serveur local : **[http://localhost:8000](http://localhost:8000)**.
+1. **Animation d'ouverture en rideau** : rideau marron, le logo Oria apparaît, puis le rideau s'ouvre sur les côtés.
+2. **Bandeau défilant + en-tête fixes** : « Nouveau studio Pilates dans la Vaunage », logo Oria et menu (3 traits sur téléphone, liens sur ordinateur).
+3. **Photo du studio** avec le bouton « Être informé de l'ouverture ».
+4. **Bienvenue chez Oria** : présentation du studio (6 Reformer, petits groupes, tous niveaux).
+5. **Le studio, le Reformer, le Coffee Shop**.
+6. **Réserver ma séance** : réservation via l'application bsport, téléphone illustré et planning hebdomadaire des cours (cours de 50 minutes).
+7. **Tarifs** : séance d'essai, cours à l'unité, packs et abonnements (6 mois d'engagement), −10 % pour les étudiants.
+8. **L'équipe** : Sharon, Maeliss et Anne (carrousel sur téléphone).
+9. **Nous contacter** : formulaire envoyé par e-mail, adresse, carte Google Maps, téléphones et horaires.
+10. **FAQ** : questions qui s'ouvrent au clic.
+
+## Fichiers
+
+- `index.html` : le contenu de la page
+- `assets/css/style.css` : l'apparence (couleurs, polices, mise en page)
+- `assets/js/main.js` : l'animation, le menu, le carrousel et l'envoi des formulaires
+- `assets/images/` : les photos et logos
+
+## Formulaires
+
+Le formulaire « Nous contacter » et l'inscription « Être informé de l'ouverture » sont envoyés à **pilates.oria@gmail.com** grâce au service gratuit FormSubmit.
+L'adresse se règle en haut du fichier `assets/js/main.js` (ligne `const ORIA_EMAIL = ...`).
+La première fois, FormSubmit envoie un e-mail « Activate Form » : il faut cliquer une fois sur le bouton pour activer la réception.
+
+## Ajouter une question à la FAQ
+
+Dans `index.html`, section `FAQ`, copier un bloc `<details class="faq-item">…</details>` et remplacer la question et la réponse.
+
+## Voir le site sur son ordinateur
+
+Double-cliquer sur `index.html` pour l'ouvrir dans le navigateur.
