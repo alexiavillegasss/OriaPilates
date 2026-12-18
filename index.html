@@ -12,89 +12,116 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Images de l'animation d'ouverture (chargées en priorité) -->
+  <link rel="preload" as="image" href="assets/images/oria-intro-mot.png">
+  <link rel="preload" as="image" href="assets/images/oria-intro-studio.png">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
+<body class="intro-playing">
 
   <!-- ==========================================================================
-       HEADER
+       ANIMATION D'OUVERTURE
+       Rideau marron, le mot « Oria » monte, « Studio Pilates » s'ouvre depuis
+       le centre, puis le rideau s'ouvre sur les côtés.
        ========================================================================== -->
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#" class="logo-link" aria-label="Oria Studio Pilates">
-        <img src="assets/images/oria-logo-cream.png" alt="Oria Studio Pilates" class="header-logo logo-light">
-        <img src="assets/images/oria-logo-taupe.png" alt="Oria Studio Pilates" class="header-logo logo-dark">
-      </a>
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-panel intro-panel-left"></div>
+    <div class="intro-panel intro-panel-right"></div>
+    <div class="intro-logo">
+      <div class="intro-mot-mask">
+        <img src="assets/images/oria-intro-mot.png" alt="" class="intro-mot">
+      </div>
+      <img src="assets/images/oria-intro-studio.png" alt="" class="intro-studio">
+    </div>
+  </div>
 
-      <!-- Desktop Nav -->
-      <nav class="nav-desktop">
-        <a href="#concept" class="nav-link">Le Studio</a>
-        <a href="#reformer" class="nav-link">Le Reformer</a>
-        <a href="#equipe" class="nav-link">L'Équipe</a>
-        <a href="#coffeeshop" class="nav-link">Coffee Shop</a>
-        <a href="#offre" class="nav-link">Offre de Lancement</a>
-        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="nav-link">Instagram</a>
-      </nav>
+  <!-- ==========================================================================
+       BANDEAU DÉFILANT + EN-TÊTE (toujours fixés en haut)
+       ========================================================================== -->
+  <div class="site-top" id="siteTop">
+    <div class="top-ticker">
+      <span class="visually-hidden">Nouveau studio Pilates dans la Vaunage</span>
+      <div class="top-ticker-track" aria-hidden="true">
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <!-- Répétition identique pour une boucle sans à-coup -->
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+        <span class="top-ticker-item">Nouveau studio Pilates dans la Vaunage</span><span class="top-ticker-sep">✦</span>
+      </div>
+    </div>
 
-      <!-- CTA & Mobile Trigger -->
-      <div class="header-actions">
-        <a href="#preinscription" class="btn-pill-avatars" data-open-modal>
-          <div class="avatar-stack">
-            <img src="assets/images/avatar-victoria.jpg" alt="Victoria Guichard" />
-            <img src="assets/images/avatar-2.jpg" alt="Oria Pilates" />
-            <img src="assets/images/avatar-3.jpg" alt="Oria Pilates" />
-          </div>
-          <span>Ouverture Prochaine</span>
+    <header class="header">
+      <div class="header-inner">
+        <a href="#" class="logo-link" aria-label="Oria Studio Pilates — retour en haut">
+          <img src="assets/images/oria-logo-full-cream.png" alt="Oria Studio Pilates" class="header-logo">
         </a>
 
-        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+        <!-- Menu visible sur ordinateur -->
+        <nav class="nav-desktop" aria-label="Menu principal">
+          <a href="#bienvenue" class="nav-link">Le studio</a>
+          <a href="#reserver" class="nav-link">Réserver ma séance</a>
+          <a href="#tarifs" class="nav-link">Tarifs</a>
+          <a href="#equipe" class="nav-link">L'équipe</a>
+          <a href="#contact" class="nav-link">Nous contacter</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-controls="mobileDrawer" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
       </div>
-    </div>
-  </header>
+    </header>
+  </div>
 
   <!-- ==========================================================================
-       MENU MOBILE PLEIN ÉCRAN (Style Ohana Screenshot 2)
+       MENU PLEIN ÉCRAN (s'ouvre sous l'en-tête avec les 3 traits)
        ========================================================================== -->
   <div class="mobile-menu-drawer" id="mobileDrawer">
-    <div class="drawer-header">
-      <img src="assets/images/oria-logo-taupe.png" alt="Oria Studio Pilates" class="drawer-logo">
-      <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Fermer le menu">&times;</button>
-    </div>
-
     <ul class="drawer-nav-list">
       <li class="drawer-nav-item">
-        <a href="#concept" class="drawer-nav-link">Le Studio</a>
+        <a href="#bienvenue" class="drawer-nav-link">Le studio</a>
       </li>
       <li class="drawer-nav-item">
-        <a href="#reformer" class="drawer-nav-link">Reformer</a>
+        <a href="#reserver" class="drawer-nav-link">Réserver ma séance</a>
       </li>
       <li class="drawer-nav-item">
-        <a href="#equipe" class="drawer-nav-link">L'Équipe</a>
+        <a href="#tarifs" class="drawer-nav-link">Tarifs</a>
       </li>
       <li class="drawer-nav-item">
-        <a href="#coffeeshop" class="drawer-nav-link">Coffee Shop</a>
+        <a href="#equipe" class="drawer-nav-link">L'équipe</a>
       </li>
       <li class="drawer-nav-item">
-        <a href="#offre" class="drawer-nav-link">Offre de Lancement</a>
+        <a href="#contact" class="drawer-nav-link">Nous contacter</a>
       </li>
       <li class="drawer-nav-item">
-        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="drawer-nav-link">Instagram</a>
+        <a href="#faq" class="drawer-nav-link">FAQ</a>
       </li>
     </ul>
 
     <div class="drawer-footer">
       <a href="#preinscription" class="btn-pill-avatars dark" data-open-modal>
         <div class="avatar-stack">
-          <img src="assets/images/avatar-victoria.jpg" alt="Victoria Guichard" />
-          <img src="assets/images/avatar-2.jpg" alt="Oria Pilates" />
-          <img src="assets/images/avatar-3.jpg" alt="Oria Pilates" />
+          <img src="assets/images/avatar-sharon.jpg" alt="Sharon" />
+          <img src="assets/images/avatar-maeliss.jpg" alt="Maeliss" />
+          <img src="assets/images/avatar-anne.jpg" alt="Anne" />
         </div>
         <span>Être informé de l'ouverture</span>
       </a>
@@ -106,44 +133,33 @@
   </div>
 
   <!-- ==========================================================================
-       HERO SECTION (Style Ohana Screenshot 1)
+       PHOTO PRINCIPALE DU STUDIO
        ========================================================================== -->
   <section class="hero" id="hero">
-    <div class="hero-background">
-      <picture>
-        <source media="(max-width: 768px)" srcset="assets/images/oria-studio-hero-mobile.jpg">
-        <img src="assets/images/oria-studio-hero.jpg" alt="Oria Studio Pilates" class="hero-img">
-      </picture>
-    </div>
+    <img src="assets/images/oria-studio-accueil.jpg" alt="Le studio Oria : l'accueil, le coffee shop et les salles de Pilates Reformer" class="hero-img">
     <div class="hero-overlay"></div>
 
-    <div class="container hero-content">
-      <div class="hero-location-tag">
-        STUDIO DE PILATES & COFFEE SHOP • VAUNAGE - NÎMES
-      </div>
+    <div class="hero-content">
+      <a href="#preinscription" class="hero-cta" data-open-modal>Être informé de l'ouverture</a>
+    </div>
+  </section>
 
-      <div class="hero-logo-center">
-        <img src="assets/images/oria-logo-hero-cream.png" alt="Oria Studio Pilates" class="hero-center-logo">
-      </div>
+  <!-- ==========================================================================
+       BIENVENUE CHEZ ORIA
+       ========================================================================== -->
+  <section class="welcome" id="bienvenue">
+    <div class="welcome-inner">
+      <h1 class="welcome-title">Bienvenue chez Oria</h1>
+      <p class="welcome-kicker">Le premier studio reformer à Langlade</p>
 
-      <h1 class="hero-tagline">
-        Le premier studio de Pilates Reformer de la Vaunage
-      </h1>
-
-      <p class="hero-subtitle">
-        Découvrez un lieu chaleureux dédié au mouvement conscient, au bien-être et au partage autour d'un Coffee Shop de spécialité.
+      <p class="welcome-text">
+        Équipé de 6 Reformer, le studio privilégie les cours en petits groupes afin de garantir un accompagnement personnalisé et une attention particulière portée à chaque pratiquant. Chaque séance est encadrée par des professeurs qualifiés, qui vous guident avec précision dans le travail de la posture, de la respiration et du mouvement.
+      </p>
+      <p class="welcome-text">
+        Situé au cœur de la Vaunage, Oria Studio Pilates s’adresse à tous les niveaux, que vous soyez débutant, sportif confirmé ou simplement à la recherche d’une activité pour prendre soin de votre corps. Grâce à la résistance des ressorts et au travail guidé du Reformer, chaque séance permet de renforcer les muscles profonds, d’améliorer la posture, de développer la mobilité et la souplesse, tout en respectant les capacités de chacun.
       </p>
 
-      <div class="hero-cta-wrap">
-        <a href="#preinscription" class="btn-pill-avatars" data-open-modal>
-          <div class="avatar-stack">
-            <img src="assets/images/avatar-victoria.jpg" alt="Victoria Guichard" />
-            <img src="assets/images/avatar-2.jpg" alt="Oria" />
-            <img src="assets/images/avatar-3.jpg" alt="Oria" />
-          </div>
-          <span>Être informé de l'ouverture</span>
-        </a>
-      </div>
+      <a href="#concept" class="welcome-link">Découvrir le studio</a>
     </div>
   </section>
 
@@ -265,71 +281,6 @@
   </section>
 
   <!-- ==========================================================================
-       L'ÉQUIPE ORIA
-       ========================================================================== -->
-  <section class="section" id="equipe" style="background-color: #FAF5ED;">
-    <div class="container">
-      <div class="text-center">
-        <span class="section-tag">L'Équipe</span>
-        <h2 class="section-title">Vos Coachs</h2>
-        <p class="section-subtitle">
-          Un accompagnement attentif et bienveillant pour vous guider pas à pas sur le Reformer.
-        </p>
-      </div>
-
-      <div class="team-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-        <!-- Victoria Guichard -->
-        <div class="team-card">
-          <div class="team-photo-wrap">
-            <img src="assets/images/victoria-guichard.jpg" alt="Victoria Guichard — Professeure de Pilates & Coach Sportive">
-          </div>
-          <div class="team-details">
-            <h3 class="team-name">Victoria Guichard</h3>
-            <div class="team-role">Professeure de Pilates & Coach Sportive</div>
-            <p class="team-quote">
-              Passionnée de sport depuis petite, Victoria a commencé très jeune avec la gym qu'elle pratiquait en compétition. En grandissant, elle n'a jamais arrêté de faire du sport, convaincue que ça jouait réellement sur son bien-être physique et mental.
-              <br><br>
-              Récemment formée en tant que coach sportive <em>Instructeur Fitness option Musculation & Personal Training</em>, et professeure de Pilates, elle saura vous apporter son accompagnement dans cette toute nouvelle discipline.
-            </p>
-          </div>
-        </div>
-
-        <!-- Coach Placeholder 2 -->
-        <div class="team-card placeholder">
-          <div class="team-photo-wrap">
-            <div class="placeholder-badge">
-              <span>🌸</span> Bientôt à vos côtés
-            </div>
-          </div>
-          <div class="team-details">
-            <h3 class="team-name" style="color: var(--text-muted);">Coach Oria</h3>
-            <div class="team-role">Arrivée Prochaine</div>
-            <p class="team-quote" style="color: var(--text-muted); font-style: italic;">
-              Un nouveau membre de l'équipe sera très bientôt dévoilé pour vous accompagner lors de vos séances.
-            </p>
-          </div>
-        </div>
-
-        <!-- Coach Placeholder 3 -->
-        <div class="team-card placeholder">
-          <div class="team-photo-wrap">
-            <div class="placeholder-badge">
-              <span>🌸</span> Bientôt à vos côtés
-            </div>
-          </div>
-          <div class="team-details">
-            <h3 class="team-name" style="color: var(--text-muted);">Coach Oria</h3>
-            <div class="team-role">Arrivée Prochaine</div>
-            <p class="team-quote" style="color: var(--text-muted); font-style: italic;">
-              Un nouveau membre de l'équipe sera très bientôt dévoilé pour vous accompagner lors de vos séances.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
        LE COFFEE SHOP (Simple)
        ========================================================================== -->
   <section class="section" id="coffeeshop">
@@ -361,58 +312,341 @@
   </section>
 
   <!-- ==========================================================================
-       OFFRE DE LANCEMENT
+       RÉSERVER MA SÉANCE (téléphone + conseil de télécharger l'application)
        ========================================================================== -->
-  <section class="section pricing-section" id="offre">
-    <div class="container text-center">
-      <span class="section-tag">Ouverture Prochaine</span>
-      <h2 class="section-title">Offre de Lancement</h2>
-      <p class="section-subtitle">
-        Pour célébrer l'arrivée d'Oria dans la Vaunage, profitez d'un tarif exclusif réservé aux premiers inscrits.
-      </p>
+  <section class="book" id="reserver">
+    <div class="book-inner">
+      <h2 class="book-title">Réserver ma séance</h2>
+      <p class="book-lead">Pour réserver vos séances, nous vous conseillons de télécharger l’application <strong>bsport</strong>.</p>
 
-      <div style="max-width: 440px; margin: 40px auto 0;">
-        <div class="pricing-card featured">
-          <span class="featured-badge">Offre Spéciale</span>
-          <div class="pricing-header">
-            <h3 class="pricing-plan-name">Pack Découverte 3 Séances</h3>
-            <p class="pricing-plan-desc">L'offre idéale pour tester le Reformer à l'ouverture du studio.</p>
+      <!-- Téléphone dessiné en HTML/CSS (illustration, pas une vraie appli) -->
+      <div class="phone" aria-hidden="true">
+        <div class="phone-screen">
+          <div class="phone-island"></div>
+          <div class="app-tabs"><span class="is-active">Réservations</span><span>Favoris</span></div>
+          <div class="app-body">
+            <div class="app-heading">Séances à venir</div>
+            <div class="app-card">
+              <div class="app-card-top">
+                <span class="app-card-title">Reformer en groupe</span>
+                <span class="app-badge">Tous niveaux</span>
+              </div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Date &amp; heure</div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Professeur</div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Oria — Langlade</div>
+            </div>
+            <div class="app-actions"><span>Itinéraire</span><span>Me désinscrire</span></div>
+            <div class="app-card">
+              <div class="app-card-top">
+                <span class="app-card-title">Reformer en groupe</span>
+                <span class="app-badge">Tous niveaux</span>
+              </div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Date &amp; heure</div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Professeur</div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Oria — Langlade</div>
+            </div>
+            <div class="app-actions"><span>Itinéraire</span><span>Me désinscrire</span></div>
+            <div class="app-heading">Séances passées</div>
+            <div class="app-card is-past">
+              <div class="app-card-top">
+                <span class="app-card-title">Reformer en groupe</span>
+                <span class="app-badge">Tous niveaux</span>
+              </div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Date &amp; heure</div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Professeur</div>
+              <div class="app-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Oria — Langlade</div>
+            </div>
           </div>
-          <div class="pricing-price-wrap">
-            <span class="price-currency">€</span>
-            <span class="price-amount">60</span>
-            <span class="price-period">soit 20 € la séance !</span>
+          <div class="app-nav">
+            <span class="app-nav-dot"></span>
+            <span class="app-nav-dot"></span>
+            <span class="app-nav-logo"><img src="assets/images/oria-logo-full-brown.png" alt=""></span>
+            <span class="app-nav-dot"></span>
+            <span class="app-nav-dot"></span>
           </div>
-          <ul class="pricing-features">
-            <li><span class="icon-check">✓</span> 3 séances de Pilates Reformer</li>
-            <li><span class="icon-check">✓</span> Valable dès l'ouverture officielle</li>
-            <li><span class="icon-check">✓</span> Accès à l'ensemble des créneaux</li>
-            <li><span class="icon-check">✓</span> Petits groupes & attention bienveillante</li>
-          </ul>
-          <button class="btn-pricing" data-open-modal>
-            Réserver mon offre de lancement
-          </button>
         </div>
+      </div>
+
+      <div class="planning" id="planning">
+        <h3 class="planning-title">Planning des cours</h3>
+        <ul class="planning-list">
+          <li class="planning-day">
+            <div class="planning-day-head"><span class="planning-day-name">Lundi</span><span class="planning-coach">avec Anne</span></div>
+            <div class="planning-slots"><span>17h30 – 18h20</span><span>18h30 – 19h20</span><span>19h30 – 20h20</span></div>
+          </li>
+          <li class="planning-day">
+            <div class="planning-day-head"><span class="planning-day-name">Mardi</span><span class="planning-coach">avec Maeliss</span></div>
+            <div class="planning-slots"><span>17h30 – 18h20</span><span>18h30 – 19h20</span><span>19h30 – 20h20</span></div>
+          </li>
+          <li class="planning-day">
+            <div class="planning-day-head"><span class="planning-day-name">Mercredi</span><span class="planning-coach">avec Sharon</span></div>
+            <div class="planning-slots"><span>17h30 – 18h20</span><span>18h30 – 19h20</span><span>19h30 – 20h20</span></div>
+          </li>
+          <li class="planning-day">
+            <div class="planning-day-head"><span class="planning-day-name">Jeudi</span><span class="planning-coach">avec Anne</span></div>
+            <div class="planning-slots"><span>17h30 – 18h20</span><span>18h30 – 19h20</span><span>19h30 – 20h20</span></div>
+          </li>
+          <li class="planning-day">
+            <div class="planning-day-head"><span class="planning-day-name">Vendredi</span><span class="planning-coach">avec Sharon</span></div>
+            <div class="planning-slots"><span>16h30 – 17h20</span><span>17h30 – 18h20</span><span>18h30 – 19h20</span></div>
+          </li>
+          <li class="planning-day">
+            <div class="planning-day-head"><span class="planning-day-name">Samedi</span><span class="planning-coach">avec Anne</span></div>
+            <div class="planning-slots"><span>9h00 – 9h50</span><span>10h00 – 10h50</span><span>11h00 – 11h50</span></div>
+          </li>
+        </ul>
+        <p class="planning-note">Chaque cours dure 50 minutes.</p>
+      </div>
+
+      <p class="book-note">Ouverture des réservations très prochainement</p>
+      <a href="#preinscription" class="hero-cta" data-open-modal>Être informé de l'ouverture</a>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TARIFS (cartes par catégorie)
+       ========================================================================== -->
+  <section class="prices" id="tarifs">
+    <div class="prices-inner">
+      <h2 class="prices-title">Tarifs</h2>
+      <p class="prices-sub">Des formules pour découvrir le Reformer, pratiquer à votre rythme ou vous engager dans la durée.</p>
+
+      <div class="price-group">
+        <h3 class="price-group-title">Découvrir</h3>
+        <div class="price-grid">
+          <article class="price-card">
+            <h4 class="price-name">Séance d’essai</h4>
+            <p class="price-desc">1 séance de Pilates Reformer</p>
+            <p class="price-value">20&nbsp;€</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="price-group">
+        <h3 class="price-group-title">À votre rythme</h3>
+        <div class="price-grid">
+          <article class="price-card">
+            <h4 class="price-name">Cours à l’unité</h4>
+            <p class="price-desc">1 séance de Pilates Reformer</p>
+            <p class="price-value">32&nbsp;€</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+          <article class="price-card">
+            <h4 class="price-name">Pack 3 cours</h4>
+            <p class="price-desc">3 séances de Pilates Reformer</p>
+            <p class="price-value">90&nbsp;€</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+          <article class="price-card">
+            <h4 class="price-name">Pack 5 cours</h4>
+            <p class="price-desc">5 séances de Pilates Reformer</p>
+            <p class="price-value">140&nbsp;€</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+          <article class="price-card">
+            <h4 class="price-name">Pack 10 cours</h4>
+            <p class="price-desc">10 séances de Pilates Reformer</p>
+            <p class="price-value">270&nbsp;€</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="price-group">
+        <h3 class="price-group-title">Les abonnements</h3>
+        <p class="price-group-sub">Abonnements avec 6 mois d’engagement.</p>
+        <div class="price-grid">
+          <article class="price-card">
+            <h4 class="price-name">2 cours / mois</h4>
+            <p class="price-desc">2 séances par mois</p>
+            <p class="price-value">56&nbsp;€<span class="price-unit"> / mois</span></p>
+            <p class="price-note">Engagement de 6 mois</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+          <article class="price-card">
+            <h4 class="price-name">4 cours / mois</h4>
+            <p class="price-desc">4 séances par mois</p>
+            <p class="price-value">95&nbsp;€<span class="price-unit"> / mois</span></p>
+            <p class="price-note">Engagement de 6 mois</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+          <article class="price-card">
+            <h4 class="price-name">8 cours / mois</h4>
+            <p class="price-desc">8 séances par mois</p>
+            <p class="price-value">185&nbsp;€<span class="price-unit"> / mois</span></p>
+            <p class="price-note">Engagement de 6 mois</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+          <article class="price-card">
+            <h4 class="price-name">12 cours / mois</h4>
+            <p class="price-desc">12 séances par mois</p>
+            <p class="price-value">260&nbsp;€<span class="price-unit"> / mois</span></p>
+            <p class="price-note">Engagement de 6 mois</p>
+            <a href="#reserver" class="price-choose">Choisir</a>
+          </article>
+        </div>
+      </div>
+
+      <p class="prices-student">−10&nbsp;% pour les étudiants</p>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       L'ÉQUIPE (carrousel : une coach à la fois sur téléphone, les 3 sur ordinateur)
+       ========================================================================== -->
+  <section class="team" id="equipe">
+    <div class="team-inner">
+      <h2 class="team-title">L’équipe Oria</h2>
+      <p class="team-sub">Un accompagnement attentif et bienveillant pour vous guider pas à pas sur le Reformer.</p>
+
+      <div class="coach-track" id="coachTrack">
+        <article class="coach-slide">
+          <div class="coach-photo">
+            <img src="assets/images/coach-sharon.jpg" alt="Sharon, coach chez Oria" loading="lazy">
+            <h3 class="coach-name">Sharon</h3>
+            <button class="coach-arrow coach-arrow-prev" data-coach-dir="-1" aria-label="Coach précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="coach-arrow coach-arrow-next" data-coach-dir="1" aria-label="Coach suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="coach-text">
+            <p>Souriante, dynamique et créative, j’aime proposer des cours variés qui allient intensité, précision et bonne humeur.</p>
+            <p>Mon objectif&nbsp;: vous faire progresser, vous challenger et surtout vous faire repartir avec le sourire&nbsp;!</p>
+          </div>
+        </article>
+        <article class="coach-slide">
+          <div class="coach-photo">
+            <img src="assets/images/coach-maeliss.jpg" alt="Maeliss, coach chez Oria" loading="lazy">
+            <h3 class="coach-name">Maeliss</h3>
+            <button class="coach-arrow coach-arrow-prev" data-coach-dir="-1" aria-label="Coach précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="coach-arrow coach-arrow-next" data-coach-dir="1" aria-label="Coach suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="coach-text">
+            <p>Ancienne sportive de haut niveau, Maeliss enseigne un Pilates tourné vers la santé. Avec elle, on ne reproduit pas des exercices&nbsp;: on apprend à comprendre son corps comme un tout relié. Les cours sont précis et attentifs à la respiration et aux sensations, pour repartir mieux dans son corps comme dans sa tête.</p>
+          </div>
+        </article>
+        <article class="coach-slide">
+          <div class="coach-photo">
+            <img src="assets/images/coach-anne.jpg" alt="Anne, coach chez Oria" loading="lazy">
+            <h3 class="coach-name">Anne</h3>
+            <button class="coach-arrow coach-arrow-prev" data-coach-dir="-1" aria-label="Coach précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button class="coach-arrow coach-arrow-next" data-coach-dir="1" aria-label="Coach suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="coach-text">
+            <p>Veille toujours à la sécurité, au bon placement et à la correction de chacun, dans un esprit bienveillant et à l'écoute. Elle s'adapte au niveau de tous pour que chacun progresse à son rythme en toute confiance.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- ==========================================================================
-       SECTION INSTAGRAM (Épurée, sans visuels flous)
+       NOUS CONTACTER (formulaire envoyé par e-mail + adresse + carte)
        ========================================================================== -->
-  <section class="section" style="padding: 70px 0;">
-    <div class="container text-center">
-      <div style="max-width: 680px; margin: 0 auto; background: #FFFFFF; border-radius: var(--radius-xl); padding: 48px 32px; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
-        <span class="section-tag" style="margin-bottom: 20px;">Communauté</span>
-        <h2 class="section-title" style="font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 14px;">
-          Suivez l'ouverture sur Instagram
-        </h2>
-        <p class="section-subtitle" style="margin-bottom: 30px;">
-          Découvrez les coulisses des préparatifs et l'annonce de la date d'ouverture officielle sur notre compte.
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2 class="contact-title">Nous contacter</h2>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="cPrenom">Prénom</label>
+          <input type="text" id="cPrenom" name="prenom" placeholder="Camille" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label for="cNom">Nom</label>
+          <input type="text" id="cNom" name="nom" placeholder="Martin" autocomplete="family-name" required>
+        </div>
+        <div class="field">
+          <label for="cEmail">E-mail</label>
+          <input type="email" id="cEmail" name="email" placeholder="camille@exemple.fr" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cTel">Téléphone</label>
+          <input type="tel" id="cTel" name="telephone" placeholder="06 12 34 56 78" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="cMessage">Votre demande</label>
+          <textarea id="cMessage" name="message" rows="4" placeholder="Bonjour, je souhaiterais…" required></textarea>
+        </div>
+        <!-- Champ piège invisible contre les robots : ne pas supprimer -->
+        <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label class="consent">
+          <input type="checkbox" id="cConsent" required>
+          <span>J’accepte que mes informations soient utilisées par Oria Studio Pilates pour répondre à ma demande.</span>
+        </label>
+
+        <button type="submit" class="contact-submit">Envoyer</button>
+        <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-address">
+        <h3 class="contact-subtitle">Adresse et accès</h3>
+        <p class="contact-name">Oria Studio Pilates</p>
+        <p class="contact-street">524 chemin des Rouzaous<br>30980 Langlade</p>
+
+        <ul class="contact-lines">
+          <li><a href="tel:+33631335114">06 31 33 51 14</a></li>
+          <li><a href="tel:+33788072190">07 88 07 21 90</a></li>
+          <li><a href="mailto:pilates.oria@gmail.com">pilates.oria@gmail.com</a></li>
+        </ul>
+
+        <div class="contact-map">
+          <iframe title="Plan d’accès au studio Oria" src="https://www.google.com/maps?q=524+chemin+des+Rouzaous+30980+Langlade&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a class="contact-maplink" href="https://www.google.com/maps/search/?api=1&amp;query=524+chemin+des+Rouzaous+30980+Langlade" target="_blank" rel="noopener">Ouvrir dans Google Maps →</a>
+
+        <h4 class="contact-hours-title">Horaires des cours</h4>
+        <p class="contact-hours">
+          Du lundi au jeudi&nbsp;: 17h30 à 20h20<br>
+          Vendredi&nbsp;: 16h30 à 19h20<br>
+          Samedi&nbsp;: 9h00 à 11h50
         </p>
-        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="btn-pill-avatars dark" style="padding: 14px 32px; font-size: 1rem; text-decoration: none; display: inline-flex;">
-          <span>Rejoindre @oria.studio_pilates &rarr;</span>
-        </a>
+        <a class="contact-maplink" href="#planning">Voir le planning détaillé →</a>
+
+        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="contact-insta"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" class="fill"/></svg><span>@oria.studio_pilates</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FAQ (questions qui s'ouvrent au clic)
+       ========================================================================== -->
+  <section class="faq" id="faq">
+    <div class="faq-inner">
+      <p class="faq-kicker">Oria FAQ</p>
+      <h2 class="faq-title">Vos questions, nos réponses</h2>
+      <p class="faq-sub">Retrouvez les informations essentielles pour préparer votre venue chez Oria.</p>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Où se trouve le studio&nbsp;?</summary>
+          <div class="faq-answer"><p>Oria Studio Pilates vous accueille au 524 chemin des Rouzaous, 30980 Langlade, au cœur de la Vaunage.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Comment réserver une séance&nbsp;?</summary>
+          <div class="faq-answer"><p>Les réservations se font sur l’application bsport. Nous vous conseillons de la télécharger pour réserver vos séances en quelques clics.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Je n’ai jamais pratiqué le Pilates Reformer, puis-je participer&nbsp;?</summary>
+          <div class="faq-answer"><p>Oui&nbsp;! Le studio s’adresse à tous les niveaux, que vous soyez débutant, sportif confirmé ou simplement à la recherche d’une activité pour prendre soin de votre corps.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Combien de temps dure une séance&nbsp;?</summary>
+          <div class="faq-answer"><p>Chaque cours dure 50 minutes. Retrouvez tous les créneaux dans le <a href="#planning">planning des cours</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Combien de personnes par cours&nbsp;?</summary>
+          <div class="faq-answer"><p>Le studio est équipé de 6 Reformer et privilégie les cours en petits groupes, pour garantir un accompagnement personnalisé.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Y a-t-il un tarif étudiant&nbsp;?</summary>
+          <div class="faq-answer"><p>Oui, les étudiants bénéficient de −10&nbsp;%.</p></div>
+        </details>
+        <!-- Pour ajouter une question, copier ce bloc :
+        <details class="faq-item">
+          <summary>La question ?</summary>
+          <div class="faq-answer"><p>La réponse.</p></div>
+        </details>
+        -->
       </div>
     </div>
   </section>
@@ -425,7 +659,9 @@
       <img src="assets/images/oria-logo-cream.png" alt="Oria Studio Pilates" class="footer-logo" style="margin: 0 auto 20px;">
       <p style="max-width: 460px; margin: 0 auto 24px; color: #C4B5A8; font-size: 0.95rem;">
         Le premier studio de Pilates Reformer & Coffee Shop de la Vaunage.<br>
-        📍 Vaunage - Nîmes
+        📍 524 chemin des Rouzaous, 30980 Langlade<br>
+        <a href="tel:+33631335114">06 31 33 51 14</a> · <a href="tel:+33788072190">07 88 07 21 90</a><br>
+        <a href="mailto:pilates.oria@gmail.com">pilates.oria@gmail.com</a>
       </p>
       <div style="margin-bottom: 30px;">
         <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" style="color: #FAF5ED; font-weight: 700; text-decoration: underline;">
@@ -448,7 +684,7 @@
       <form id="bookingForm">
         <h3 class="modal-title">Ouverture Prochainement ✨</h3>
         <p class="modal-subtitle">
-          Laissez vos coordonnées pour être informé(e) en priorité de l'ouverture officielle dans la Vaunage et réserver votre <strong>offre 3 séances à 20 €</strong>.
+          Laissez vos coordonnées pour être informé(e) en priorité de l'ouverture officielle du studio à Langlade.
         </p>
 
         <div class="modal-form-group">
@@ -469,6 +705,7 @@
         <button type="submit" class="btn-modal-submit">
           M'inscrire sur la liste d'attente
         </button>
+        <p class="form-status form-status-light" id="modalStatus" role="status" aria-live="polite"></p>
       </form>
 
       <div class="booking-success-box" id="bookingSuccessBox">
