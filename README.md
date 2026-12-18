@@ -11,10 +11,10 @@ Site vitrine d'**Oria Studio Pilates**, le premier studio de Pilates Reformer à
 2. **Bandeau défilant + en-tête fixes** : « Nouveau studio Pilates dans la Vaunage », logo Oria et menu (3 traits sur téléphone, liens sur ordinateur).
 3. **Photo du studio** avec le bouton « Être informé de l'ouverture ».
 4. **Bienvenue chez Oria** : présentation du studio (6 Reformer, petits groupes, tous niveaux).
-5. **Le studio, le Reformer, le Coffee Shop**.
+5. **Le Reformer** : présentation de la machine (photo à venir).
 6. **Réserver ma séance** : réservation via l'application bsport, téléphone illustré et planning hebdomadaire des cours (cours de 50 minutes).
 7. **Tarifs** : séance d'essai, cours à l'unité, packs et abonnements (6 mois d'engagement), −10 % pour les étudiants.
-8. **L'équipe** : Sharon, Maeliss et Anne (carrousel sur téléphone).
+8. **L'équipe** : Sharon, Maeliss et Anne (carrousel, une coach à la fois).
 9. **Nous contacter** : formulaire envoyé par e-mail, adresse, carte Google Maps, téléphones et horaires.
 10. **FAQ** : questions qui s'ouvrent au clic.
 

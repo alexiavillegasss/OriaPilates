@@ -4,7 +4,7 @@
  */
 
 /* ==========================================================================
-   ⚙️ RÉGLAGE À FAIRE : l'adresse e-mail qui reçoit les messages du site
+   RÉGLAGE À FAIRE : l'adresse e-mail qui reçoit les messages du site
    (formulaire « Nous contacter » + inscriptions « Être informé de l'ouverture »).
    Écrire l'adresse entre les guillemets, par exemple :
    const ORIA_EMAIL = 'contact@oria-pilates.fr';
@@ -250,8 +250,8 @@ function initSmoothScroll() {
 }
 
 /* 6. CARROUSEL DE L'ÉQUIPE
-   Sur téléphone : une coach à la fois, on glisse avec le doigt ou on
-   utilise les flèches (après la dernière, on revient à la première). */
+   Une coach à la fois : on glisse avec le doigt ou on utilise les
+   flèches (après la dernière, on revient à la première). */
 function initCoachCarousel() {
   const track = document.getElementById('coachTrack');
   if (!track) return;
@@ -271,7 +271,8 @@ function initCoachCarousel() {
     return best;
   };
 
-  track.querySelectorAll('[data-coach-dir]').forEach(btn => {
+  const carousel = track.closest('.coach-carousel') || track;
+  carousel.querySelectorAll('[data-coach-dir]').forEach(btn => {
     btn.addEventListener('click', () => {
       const dir = parseInt(btn.dataset.coachDir, 10) || 1;
       const next = (currentIndex() + dir + slides.length) % slides.length;
