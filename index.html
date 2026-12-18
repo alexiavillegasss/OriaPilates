@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oria • Studio Pilates & Coffee Shop — Vaunage - Nîmes</title>
+  <meta name="description" content="Oria Studio Pilates & Coffee Shop. Le premier studio de Pilates Reformer de la Vaunage (Nîmes). Ouverture prochainement.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo-link" aria-label="Oria Studio Pilates">
+        <img src="assets/images/oria-logo-cream.png" alt="Oria Studio Pilates" class="header-logo logo-light">
+        <img src="assets/images/oria-logo-taupe.png" alt="Oria Studio Pilates" class="header-logo logo-dark">
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-desktop">
+        <a href="#concept" class="nav-link">Le Studio</a>
+        <a href="#reformer" class="nav-link">Le Reformer</a>
+        <a href="#equipe" class="nav-link">L'Équipe</a>
+        <a href="#coffeeshop" class="nav-link">Coffee Shop</a>
+        <a href="#offre" class="nav-link">Offre de Lancement</a>
+        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="nav-link">Instagram</a>
+      </nav>
+
+      <!-- CTA & Mobile Trigger -->
+      <div class="header-actions">
+        <a href="#preinscription" class="btn-pill-avatars" data-open-modal>
+          <div class="avatar-stack">
+            <img src="assets/images/avatar-victoria.jpg" alt="Victoria Guichard" />
+            <img src="assets/images/avatar-2.jpg" alt="Oria Pilates" />
+            <img src="assets/images/avatar-3.jpg" alt="Oria Pilates" />
+          </div>
+          <span>Ouverture Prochaine</span>
+        </a>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       MENU MOBILE PLEIN ÉCRAN (Style Ohana Screenshot 2)
+       ========================================================================== -->
+  <div class="mobile-menu-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <img src="assets/images/oria-logo-taupe.png" alt="Oria Studio Pilates" class="drawer-logo">
+      <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Fermer le menu">&times;</button>
+    </div>
+
+    <ul class="drawer-nav-list">
+      <li class="drawer-nav-item">
+        <a href="#concept" class="drawer-nav-link">Le Studio</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a href="#reformer" class="drawer-nav-link">Reformer</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a href="#equipe" class="drawer-nav-link">L'Équipe</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a href="#coffeeshop" class="drawer-nav-link">Coffee Shop</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a href="#offre" class="drawer-nav-link">Offre de Lancement</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="drawer-nav-link">Instagram</a>
+      </li>
+    </ul>
+
+    <div class="drawer-footer">
+      <a href="#preinscription" class="btn-pill-avatars dark" data-open-modal>
+        <div class="avatar-stack">
+          <img src="assets/images/avatar-victoria.jpg" alt="Victoria Guichard" />
+          <img src="assets/images/avatar-2.jpg" alt="Oria Pilates" />
+          <img src="assets/images/avatar-3.jpg" alt="Oria Pilates" />
+        </div>
+        <span>Être informé de l'ouverture</span>
+      </a>
+
+      <div class="drawer-marquee">
+        ORIA 🌸 STUDIO PILATES & COFFEE SHOP 🌸 VAUNAGE - NÎMES 🌸 OUVERTURE PROCHAINEMENT
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       HERO SECTION (Style Ohana Screenshot 1)
+       ========================================================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-background">
+      <picture>
+        <source media="(max-width: 768px)" srcset="assets/images/oria-studio-hero-mobile.jpg">
+        <img src="assets/images/oria-studio-hero.jpg" alt="Oria Studio Pilates" class="hero-img">
+      </picture>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-location-tag">
+        STUDIO DE PILATES & COFFEE SHOP • VAUNAGE - NÎMES
+      </div>
+
+      <div class="hero-logo-center">
+        <img src="assets/images/oria-logo-hero-cream.png" alt="Oria Studio Pilates" class="hero-center-logo">
+      </div>
+
+      <h1 class="hero-tagline">
+        Le premier studio de Pilates Reformer de la Vaunage
+      </h1>
+
+      <p class="hero-subtitle">
+        Découvrez un lieu chaleureux dédié au mouvement conscient, au bien-être et au partage autour d'un Coffee Shop de spécialité.
+      </p>
+
+      <div class="hero-cta-wrap">
+        <a href="#preinscription" class="btn-pill-avatars" data-open-modal>
+          <div class="avatar-stack">
+            <img src="assets/images/avatar-victoria.jpg" alt="Victoria Guichard" />
+            <img src="assets/images/avatar-2.jpg" alt="Oria" />
+            <img src="assets/images/avatar-3.jpg" alt="Oria" />
+          </div>
+          <span>Être informé de l'ouverture</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       RUBAN DÉFILANT
+       ========================================================================== -->
+  <div class="marquee-ticker-wrap">
+    <div class="marquee-ticker-content">
+      <div class="marquee-item">PILATES REFORMER <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">COFFEE SHOP <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">1ER STUDIO DE LA VAUNAGE <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">VAUNAGE - NÎMES <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">OUVERTURE PROCHAINEMENT <span class="marquee-dot">✦</span></div>
+      <!-- Répétition pour boucle infinie fluide -->
+      <div class="marquee-item">PILATES REFORMER <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">COFFEE SHOP <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">1ER STUDIO DE LA VAUNAGE <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">VAUNAGE - NÎMES <span class="marquee-dot">✦</span></div>
+      <div class="marquee-item">OUVERTURE PROCHAINEMENT <span class="marquee-dot">✦</span></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       LE CONCEPT (Simple & direct)
+       ========================================================================== -->
+  <section class="section" id="concept">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visuals">
+          <div class="about-main-card placeholder-studio-card">
+            <div class="placeholder-studio-inner">
+              <span class="placeholder-icon">📷</span>
+              <h3 class="placeholder-title">Photos du studio à venir</h3>
+              <p class="placeholder-sub">En cours d'aménagement dans la Vaunage ✨</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">Le Studio</span>
+          <h2 class="section-title">
+            Le premier studio de Pilates Reformer de la Vaunage
+          </h2>
+          <p class="section-subtitle" style="margin: 0 0 24px 0;">
+            Oria est un nouveau lieu dédié au mouvement conscient et au bien-être à proximité de Nîmes.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 28px; line-height: 1.7;">
+            Un espace chaleureux pensé pour pratiquer le Pilates sur machine Reformer et partager un café de spécialité après l'effort, dans une ambiance conviviale et bienveillante.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon">🌸</div>
+              <h3 class="pillar-title">Pilates Reformer</h3>
+              <p class="pillar-desc">Travail musculaire profond et postural sur machine avec ressorts, adapté à tous les niveaux.</p>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon">☕</div>
+              <h3 class="pillar-title">Coffee Shop</h3>
+              <p class="pillar-desc">Un coin café de spécialité et boissons chaudes pour échanger avant ou après chaque séance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LE REFORMER (Simple)
+       ========================================================================== -->
+  <section class="section classes-section" id="reformer">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">La Méthode</span>
+        <h2 class="section-title">Pourquoi le Reformer ?</h2>
+        <p class="section-subtitle">
+          Une machine d'entraînement complète créée pour sculpter le corps en douceur, sans choc pour les articulations.
+        </p>
+      </div>
+
+      <div class="classes-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <div class="class-card">
+          <div class="class-image-wrap">
+            <img src="assets/images/studio-reformer-1.jpg" alt="Machines Reformer Oria">
+          </div>
+          <div class="class-body">
+            <h3 class="class-title">Renforcement Profond</h3>
+            <p class="class-desc">
+              Le système de ressorts et de chariot mobile active les muscles stabilisateurs du centre du corps (core), affine la taille et galbe la silhouette.
+            </p>
+          </div>
+        </div>
+
+        <div class="class-card">
+          <div class="class-image-wrap">
+            <img src="assets/images/pilates-pose-1.jpg" alt="Posture et souplesse">
+          </div>
+          <div class="class-body">
+            <h3 class="class-title">Posture & Souplesse</h3>
+            <p class="class-desc">
+              Le Reformer guide l'alignement de la colonne vertébrale, dénoue les tensions dorsales et étire les muscles en longueur pour une sensation de légèreté.
+            </p>
+          </div>
+        </div>
+
+        <div class="class-card">
+          <div class="class-image-wrap">
+            <img src="assets/images/studio-reformer-2.jpg" alt="Douceur articulaire">
+          </div>
+          <div class="class-body">
+            <h3 class="class-title">Zéro Impact Articulaire</h3>
+            <p class="class-desc">
+              Un travail intense mais sans sauts ni impacts au sol. Idéal pour pratiquer en toute sécurité quel que soit votre niveau.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       L'ÉQUIPE ORIA
+       ========================================================================== -->
+  <section class="section" id="equipe" style="background-color: #FAF5ED;">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">L'Équipe</span>
+        <h2 class="section-title">Vos Coachs</h2>
+        <p class="section-subtitle">
+          Un accompagnement attentif et bienveillant pour vous guider pas à pas sur le Reformer.
+        </p>
+      </div>
+
+      <div class="team-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <!-- Victoria Guichard -->
+        <div class="team-card">
+          <div class="team-photo-wrap">
+            <img src="assets/images/victoria-guichard.jpg" alt="Victoria Guichard — Professeure de Pilates & Coach Sportive">
+          </div>
+          <div class="team-details">
+            <h3 class="team-name">Victoria Guichard</h3>
+            <div class="team-role">Professeure de Pilates & Coach Sportive</div>
+            <p class="team-quote">
+              Passionnée de sport depuis petite, Victoria a commencé très jeune avec la gym qu'elle pratiquait en compétition. En grandissant, elle n'a jamais arrêté de faire du sport, convaincue que ça jouait réellement sur son bien-être physique et mental.
+              <br><br>
+              Récemment formée en tant que coach sportive <em>Instructeur Fitness option Musculation & Personal Training</em>, et professeure de Pilates, elle saura vous apporter son accompagnement dans cette toute nouvelle discipline.
+            </p>
+          </div>
+        </div>
+
+        <!-- Coach Placeholder 2 -->
+        <div class="team-card placeholder">
+          <div class="team-photo-wrap">
+            <div class="placeholder-badge">
+              <span>🌸</span> Bientôt à vos côtés
+            </div>
+          </div>
+          <div class="team-details">
+            <h3 class="team-name" style="color: var(--text-muted);">Coach Oria</h3>
+            <div class="team-role">Arrivée Prochaine</div>
+            <p class="team-quote" style="color: var(--text-muted); font-style: italic;">
+              Un nouveau membre de l'équipe sera très bientôt dévoilé pour vous accompagner lors de vos séances.
+            </p>
+          </div>
+        </div>
+
+        <!-- Coach Placeholder 3 -->
+        <div class="team-card placeholder">
+          <div class="team-photo-wrap">
+            <div class="placeholder-badge">
+              <span>🌸</span> Bientôt à vos côtés
+            </div>
+          </div>
+          <div class="team-details">
+            <h3 class="team-name" style="color: var(--text-muted);">Coach Oria</h3>
+            <div class="team-role">Arrivée Prochaine</div>
+            <p class="team-quote" style="color: var(--text-muted); font-style: italic;">
+              Un nouveau membre de l'équipe sera très bientôt dévoilé pour vous accompagner lors de vos séances.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LE COFFEE SHOP (Simple)
+       ========================================================================== -->
+  <section class="section" id="coffeeshop">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-tag">Espace de Vie</span>
+          <h2 class="section-title">
+            Coffee Shop & Convivialité
+          </h2>
+          <p class="section-subtitle" style="margin: 0 0 20px 0;">
+            Chez Oria, nous croyons qu'un studio de pilates doit être un vrai lieu de vie où l'on prend le temps de se poser.
+          </p>
+          <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 24px;">
+            Venez déguster un café de spécialité, un matcha ou une boisson fraîche dans un espace doux et reposant. Le lieu parfait pour discuter avec la communauté ou simplement souffler après votre séance.
+          </p>
+          <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="btn-class-book">
+            Suivre l'avancée sur Instagram &rarr;
+          </a>
+        </div>
+
+        <div class="about-visuals">
+          <div class="about-main-card">
+            <img src="assets/images/coffee-matcha.jpg" alt="Coffee Shop Oria">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       OFFRE DE LANCEMENT
+       ========================================================================== -->
+  <section class="section pricing-section" id="offre">
+    <div class="container text-center">
+      <span class="section-tag">Ouverture Prochaine</span>
+      <h2 class="section-title">Offre de Lancement</h2>
+      <p class="section-subtitle">
+        Pour célébrer l'arrivée d'Oria dans la Vaunage, profitez d'un tarif exclusif réservé aux premiers inscrits.
+      </p>
+
+      <div style="max-width: 440px; margin: 40px auto 0;">
+        <div class="pricing-card featured">
+          <span class="featured-badge">Offre Spéciale</span>
+          <div class="pricing-header">
+            <h3 class="pricing-plan-name">Pack Découverte 3 Séances</h3>
+            <p class="pricing-plan-desc">L'offre idéale pour tester le Reformer à l'ouverture du studio.</p>
+          </div>
+          <div class="pricing-price-wrap">
+            <span class="price-currency">€</span>
+            <span class="price-amount">60</span>
+            <span class="price-period">soit 20 € la séance !</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="icon-check">✓</span> 3 séances de Pilates Reformer</li>
+            <li><span class="icon-check">✓</span> Valable dès l'ouverture officielle</li>
+            <li><span class="icon-check">✓</span> Accès à l'ensemble des créneaux</li>
+            <li><span class="icon-check">✓</span> Petits groupes & attention bienveillante</li>
+          </ul>
+          <button class="btn-pricing" data-open-modal>
+            Réserver mon offre de lancement
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION INSTAGRAM (Épurée, sans visuels flous)
+       ========================================================================== -->
+  <section class="section" style="padding: 70px 0;">
+    <div class="container text-center">
+      <div style="max-width: 680px; margin: 0 auto; background: #FFFFFF; border-radius: var(--radius-xl); padding: 48px 32px; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
+        <span class="section-tag" style="margin-bottom: 20px;">Communauté</span>
+        <h2 class="section-title" style="font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 14px;">
+          Suivez l'ouverture sur Instagram
+        </h2>
+        <p class="section-subtitle" style="margin-bottom: 30px;">
+          Découvrez les coulisses des préparatifs et l'annonce de la date d'ouverture officielle sur notre compte.
+        </p>
+        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" class="btn-pill-avatars dark" style="padding: 14px 32px; font-size: 1rem; text-decoration: none; display: inline-flex;">
+          <span>Rejoindre @oria.studio_pilates &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container text-center">
+      <img src="assets/images/oria-logo-cream.png" alt="Oria Studio Pilates" class="footer-logo" style="margin: 0 auto 20px;">
+      <p style="max-width: 460px; margin: 0 auto 24px; color: #C4B5A8; font-size: 0.95rem;">
+        Le premier studio de Pilates Reformer & Coffee Shop de la Vaunage.<br>
+        📍 Vaunage - Nîmes
+      </p>
+      <div style="margin-bottom: 30px;">
+        <a href="https://www.instagram.com/oria.studio_pilates/" target="_blank" rel="noopener" style="color: #FAF5ED; font-weight: 700; text-decoration: underline;">
+          Suivez-nous sur Instagram @oria.studio_pilates
+        </a>
+      </div>
+      <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; font-size: 0.85rem; color: #8C7B71;">
+        &copy; 2026 Oria Studio Pilates. Tous droits réservés.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL SIMPLE DE PRÉ-INSCRIPTION (Sans fioritures)
+       ========================================================================== -->
+  <div class="modal-backdrop" id="bookingModal">
+    <div class="modal-box" style="max-width: 480px;">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Fermer">&times;</button>
+
+      <form id="bookingForm">
+        <h3 class="modal-title">Ouverture Prochainement ✨</h3>
+        <p class="modal-subtitle">
+          Laissez vos coordonnées pour être informé(e) en priorité de l'ouverture officielle dans la Vaunage et réserver votre <strong>offre 3 séances à 20 €</strong>.
+        </p>
+
+        <div class="modal-form-group">
+          <label class="modal-label" for="modalName">Prénom & Nom</label>
+          <input type="text" class="modal-input" id="modalName" placeholder="Votre nom complet" required>
+        </div>
+
+        <div class="modal-form-group">
+          <label class="modal-label" for="modalEmail">Adresse Email</label>
+          <input type="email" class="modal-input" id="modalEmail" placeholder="votre.email@exemple.com" required>
+        </div>
+
+        <div class="modal-form-group">
+          <label class="modal-label" for="modalPhone">Téléphone (facultatif)</label>
+          <input type="tel" class="modal-input" id="modalPhone" placeholder="06 00 00 00 00">
+        </div>
+
+        <button type="submit" class="btn-modal-submit">
+          M'inscrire sur la liste d'attente
+        </button>
+      </form>
+
+      <div class="booking-success-box" id="bookingSuccessBox">
+        <div class="success-icon-wrap">✓</div>
+        <h3 class="modal-title" style="margin-bottom: 12px;">Merci beaucoup !</h3>
+        <p class="modal-subtitle" id="successSummary">
+          Votre inscription sur la liste d'attente est enregistrée.
+        </p>
+        <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 24px;">
+          Nous vous contacterons dès que les réservations pour l'ouverture seront ouvertes.
+        </p>
+        <button class="btn-modal-submit" onclick="document.getElementById('modalCloseBtn').click()">
+          Fermer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
